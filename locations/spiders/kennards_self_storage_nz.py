@@ -17,7 +17,6 @@ class KennardsSelfStorageNZSpider(SitemapSpider, StructuredDataSpider):
     wanted_types = ["SelfStorage"]
     search_for_twitter = False
     search_for_facebook = False
-    requires_proxy = True
     custom_settings = {"USER_AGENT": BROWSER_DEFAULT, "ROBOTSTXT_OBEY": False}
 
     def pre_process_data(self, ld_data: dict, **kwargs: Any) -> None:
